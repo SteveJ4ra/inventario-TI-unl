@@ -23,6 +23,7 @@ website:
       - {href: api.qmd, text: API}
       - {href: seguridad.qmd, text: Seguridad}
       - {href: validacion.qmd, text: Validación}
+      - {href: aa6.qmd, text: AA 6}
       - {href: operacion.qmd, text: Operación}
       - {href: equipo.qmd, text: Evolución}
   page-footer: Desarrollo Basado en Plataformas · UNL · Unidad 1

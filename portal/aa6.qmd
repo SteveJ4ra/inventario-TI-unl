@@ -1,0 +1,18 @@
+---
+title: AA 6 · Estándares e integración web
+---
+
+El dossier del Grupo 5 examina tecnologías web, mecanismos de integración y una consulta real de activos desde el frontend. Las capturas corresponden a la ruta histórica `/api/assets/`; el adaptador `/api/v1/assets/` tiene un contrato distinto.
+
+## Entregables
+
+- [Dossier principal en Markdown](recursos/docs/web-standards-dossier.md).
+- [Informe académico complementario en PDF](recursos/docs/AA6_Dossier_Grupo5_Formato_Academico.pdf).
+- [Índice de evidencias y límites de la captura](recursos/docs/aa6-evidencias/README.md).
+- [Registro de integración y validación](recursos/docs/aa6-evidencias/INTEGRACION_T06.md).
+
+## Evidencia de navegador
+
+Las cinco capturas auténticas de Network se conservan como archivos independientes: [solicitud seleccionada](recursos/docs/aa6-evidencias/evidencias/figura_01_network.png), [cabeceras](recursos/docs/aa6-evidencias/evidencias/figura_02_headers.png), [respuesta](recursos/docs/aa6-evidencias/evidencias/figura_03_response.png), [tiempos](recursos/docs/aa6-evidencias/evidencias/figura_04_timing.png) y [parámetros](recursos/docs/aa6-evidencias/evidencias/figura_05_parametros.png).
+
+La investigación, las referencias y el registro de contribuciones están en el dossier principal. Los aportes individuales específicos de AA 6 requieren confirmación del equipo.
