@@ -1,0 +1,65 @@
+{
+  "status": 200,
+  "procedencia": "Captura CDP de una repetición independiente de la misma búsqueda mostrada en las figuras 1–5; resultado contrastado visualmente en DevTools Response.",
+  "statusText": "OK",
+  "mimeType": "application/json",
+  "headers": {
+    "cache-control": "private, no-store, no-cache, max-age=0",
+    "cross-origin-opener-policy": "same-origin",
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "same-origin",
+    "content-length": "963",
+    "content-type": "application/json",
+    "vary": "Cookie",
+    "x-frame-options": "DENY"
+  },
+  "body": {
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+      {
+        "id": 1,
+        "code": "TI-900001",
+        "name": "Portátil ficticio AA6",
+        "description": "Equipo ficticio para auditoría HTTP AA6",
+        "category": "portatil",
+        "brand": "Ejemplo",
+        "model": "P1",
+        "serial_number": "AA6-P1",
+        "location": "Laboratorio ficticio",
+        "condition": "operativo",
+        "lifecycle_status": "localizado",
+        "assignment": "disponible",
+        "active_maintenance_id": null,
+        "current_custodian": null,
+        "revision": 0,
+        "created_at": "2026-12-04T01:50:30.333929Z",
+        "created_by": {
+          "id": 1,
+          "username": "gestor_aa6_t03"
+        },
+        "rectifiable_movement_id": null,
+        "faculty_id": 1,
+        "acquisition": {
+          "document_id": 1,
+          "source": "PURCHASE",
+          "reference": "AA6-T03-FICTICIA",
+          "document_date": "2026-12-03",
+          "supplier": "Proveedor ficticio",
+          "support_type": "",
+          "invoice_total": "800.00",
+          "currency": "USD",
+          "item_value": "500.00",
+          "acquired_on": "2026-12-03",
+          "date_unknown_reason": ""
+        },
+        "last_lifecycle_status": null,
+        "last_assignment": null,
+        "last_condition": null,
+        "last_location": null,
+        "last_custodian": null
+      }
+    ]
+  }
+}

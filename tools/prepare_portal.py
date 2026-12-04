@@ -7,7 +7,7 @@ DEST=ROOT/"portal"/"recursos"
 assert DEST.resolve().parent == (ROOT/"portal").resolve() and DEST.name == "recursos"
 if DEST.exists():
     shutil.rmtree(DEST)
-allowed={".md",".json",".png",".svg",".puml",".dsl",".bpmn",".txt",".csv"}
+allowed={".md",".json",".png",".svg",".puml",".dsl",".bpmn",".txt",".csv",".pdf"}
 for folder in ["docs","specs"]:
     for source in (ROOT/folder).rglob("*"):
         if source.is_file() and source.suffix.lower() in allowed:

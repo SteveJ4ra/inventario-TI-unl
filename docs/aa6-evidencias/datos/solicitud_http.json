@@ -1,0 +1,39 @@
+{
+  "url": "http://127.0.0.1:5173/api/assets/?search=ficticio&category=portatil&page=1",
+  "method": "GET",
+  "procedencia": "Captura CDP de una repetición independiente de la misma búsqueda mostrada en las figuras 1–5; no es el mismo requestId.",
+  "query": {
+    "search": "ficticio",
+    "category": "portatil",
+    "page": "1"
+  },
+  "headers": {
+    "Referer": "http://127.0.0.1:5173/"
+  },
+  "body": null,
+  "body_note": "GET sin cuerpo",
+  "origin": "http://127.0.0.1:5173/",
+  "initiator": {
+    "type": "script",
+    "stack": [
+      {
+        "functionName": "send",
+        "url": "http://127.0.0.1:5173/src/api.ts",
+        "lineNumber": 35,
+        "columnNumber": 20
+      },
+      {
+        "functionName": "request",
+        "url": "http://127.0.0.1:5173/src/api.ts",
+        "lineNumber": 56,
+        "columnNumber": 9
+      },
+      {
+        "functionName": "",
+        "url": "http://127.0.0.1:5173/src/App.tsx",
+        "lineNumber": 401,
+        "columnNumber": 4
+      }
+    ]
+  }
+}

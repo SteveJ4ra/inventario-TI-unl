@@ -40,6 +40,6 @@ Gestores y operador se provisionan por comando local; revisores desde administra
 
 ## Lectura del portal
 
-[Especificaciones](sdd.qmd), [BPMN](procesos.qmd), [arquitectura](arquitectura.qmd), [API](api.qmd), [seguridad](seguridad.qmd), [validación](validacion.qmd), [operación](operacion.qmd) y [evolución](equipo.qmd).
+[Especificaciones](sdd.qmd), [BPMN](procesos.qmd), [arquitectura](arquitectura.qmd), [API](api.qmd), [seguridad](seguridad.qmd), [validación](validacion.qmd), [AA 6](aa6.qmd), [operación](operacion.qmd) y [evolución](equipo.qmd).
 
 [Repositorio](https://github.com/SteveJ4ra/inventario-TI-unl/tree/develop). [Portal técnico publicado](https://stevej4ra.github.io/inventario-TI-unl/). Pages sirve documentación estática; el backend funciona con Docker Compose local.

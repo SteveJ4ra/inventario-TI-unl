@@ -1,0 +1,17 @@
+{
+  "unit": "ms",
+  "devtools_visual": {
+    "metric": "Total mostrado en Network > Timing para la solicitud de las figuras 1–5",
+    "totalMs": 276.91,
+    "waitingForServerResponseMs": 271.04,
+    "source": "figura_04_timing.png"
+  },
+  "cdp_repeticion": {
+    "metric": "Duración entre Network.requestWillBeSent y Network.loadingFinished",
+    "totalMs": 201.61,
+    "receiveHeadersEndMs": 200.353,
+    "encodedDataLength": 1365,
+    "source": "capture_http.mjs; solicitud independiente con iguales filtros"
+  },
+  "conditions": "Chrome local sin limitación de red, Vite 127.0.0.1:5173, proxy a Django 127.0.0.1:8000 y PostgreSQL aislado 127.0.0.1:55432. Son dos ejecuciones de la misma búsqueda; no se calculó promedio ni tiempo puro de servidor."
+}
